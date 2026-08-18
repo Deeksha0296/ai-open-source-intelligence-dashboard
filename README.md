@@ -1,6 +1,6 @@
 # 🤖 AI Open Source Intelligence Dashboard : 2026
 
-An end-to-end data analytics project analyzing 24,664 GitHub repositories across the AI, ML, Agent, RAG, and LLM ecosystems built to uncover which frameworks are actually being adopted, and which "popular" projects are quietly abandoned.
+An end-to-end data analytics project analyzing 24,664 GitHub repositories across AI, ML, Agent, RAG, and LLM ecosystems to uncover which frameworks are gaining real-world adoption and which seemingly popular projects are losing momentum or becoming inactive.
 
 
 ## 📌 Project Overview
